@@ -1,0 +1,8 @@
+# Keep the Colab runtime's CUDA build of torch.
+transformers==4.57.3
+rank-bm25==0.2.2
+networkx==3.7
+numpy>=2.0,<2.4
+scipy>=1.14
+requests>=2.32
+pyarrow>=18
